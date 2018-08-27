@@ -7,9 +7,9 @@ so the .py files are run via _click-to-launch_ in dolphin filemanager:
     for FILE in $(find ./examples/ -maxdepth 5 -type f -name "*.py"); do
       chmod +x $FILE
       cat ./shebangPYheader >> /tmp/_xx 
-      cat $FILE >> /tmp/_xx 
-      cat          /tmp/_xx  > $FILE
-      rm           /tmp/_xx
+      cat $FILE             >> /tmp/_xx 
+      cat                      /tmp/_xx  > $FILE
+      rm                       /tmp/_xx
     done
 ***
 
