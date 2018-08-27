@@ -1,9 +1,6 @@
 so the .py files are run via _click-to-launch_ in dolphin filemanager:
 
 ***
-
-so the .py files are run via click-to-launch  in dolphin filemanager:
-
     #!/bin/bash
     rm                         /tmp/_xx
     echo -e "#!/usr/bin/python3 \n# -*- coding: utf-8 -*- \n" > ./shebangPYheader
