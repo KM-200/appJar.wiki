@@ -12,5 +12,14 @@ so the .py files are run via _click-to-launch_ in dolphin filemanager:
       rm                       /tmp/_xx
     done
 ***
+***
+
+
+      msg 'prepend py2 header in alternate fashion'
+      find . -type f -print0 | xargs -0 sed -i 's#/usr/bin/python$#/usr/bin/python2#g'
+      find . -type f -print0 | xargs -0 sed -i 's#/usr/bin/env python$#/usr/bin/env python2#g'
+}
+
+***
 
 now all the example files can be **clicked** and run nicely !
